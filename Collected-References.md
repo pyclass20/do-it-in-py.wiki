@@ -1,2 +1,3 @@
 - https://hackernoon.com/scraping-yahoo-finance-data-using-python-ayu3zyl
 - https://ntguardian.wordpress.com/2018/07/17/stock-data-analysis-python-v2/
+- https://medium.com/código-ecuador/how-to-scrape-yahoo-price-history-data-with-python-52751eee9b
